@@ -943,6 +943,8 @@ gtk_scale_button_scroll_controller_scroll (GtkEventControllerScroll *scroll,
                                            double                    dy,
                                            GtkScaleButton           *button)
 {
+  return GDK_EVENT_PROPAGATE;
+
   GtkScaleButtonPrivate *priv = gtk_scale_button_get_instance_private (button);
   GtkAdjustment *adjustment;
   double d;

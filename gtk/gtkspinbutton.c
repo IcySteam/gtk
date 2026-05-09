@@ -917,6 +917,8 @@ scroll_controller_scroll (GtkEventControllerScroll *Scroll,
                           double                    dy,
                           GtkWidget                *widget)
 {
+  return GDK_EVENT_PROPAGATE;
+
   GtkSpinButton *spin = GTK_SPIN_BUTTON (widget);
 
   if (!gtk_widget_has_focus (widget))

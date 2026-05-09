@@ -1682,6 +1682,8 @@ gtk_combo_box_scroll_controller_scroll (GtkEventControllerScroll *scroll,
                                         double                    dy,
                                         GtkComboBox              *combo_box)
 {
+  return GDK_EVENT_PROPAGATE;
+
   GtkComboBoxPrivate *priv = gtk_combo_box_get_instance_private (combo_box);
   gboolean found = FALSE;
   GtkTreeIter iter;

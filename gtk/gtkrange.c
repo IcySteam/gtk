@@ -2235,6 +2235,8 @@ gtk_range_scroll_controller_scroll (GtkEventControllerScroll *scroll,
                                     double                    dy,
                                     GtkRange                 *range)
 {
+  return GDK_EVENT_PROPAGATE;
+
   GtkRangePrivate *priv = gtk_range_get_instance_private (range);
   double delta;
   gboolean handled;
