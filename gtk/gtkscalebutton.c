@@ -780,6 +780,8 @@ static gboolean
 gtk_scale_button_scroll (GtkWidget      *widget,
 			 GdkEventScroll *event)
 {
+  return FALSE;
+
   GtkScaleButton *button;
   GtkScaleButtonPrivate *priv;
   GtkAdjustment *adjustment;

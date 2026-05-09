@@ -1332,6 +1332,8 @@ static gint
 gtk_spin_button_scroll (GtkWidget      *widget,
                         GdkEventScroll *event)
 {
+  return FALSE;
+
   GtkSpinButton *spin = GTK_SPIN_BUTTON (widget);
   GtkSpinButtonPrivate *priv = spin->priv;
 
